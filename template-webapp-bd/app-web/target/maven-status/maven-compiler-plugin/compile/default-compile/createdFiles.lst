@@ -1,0 +1,8 @@
+br\edu\ifpb\bd\dto\AlunoDTO.class
+br\edu\ifpb\bd\util\Conexao.class
+br\edu\ifpb\bd\servlet\ListarEstadoServlet.class
+br\edu\ifpb\bd\servlet\EditarEstadoServlet.class
+br\edu\ifpb\bd\servlet\CadastrarEstadoServlet.class
+br\edu\ifpb\bd\servlet\ExcluirEstadoServlet.class
+br\edu\ifpb\bd\dao\EstadoDAO.class
+br\edu\ifpb\bd\model\Estado.class
